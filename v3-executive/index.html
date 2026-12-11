@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfect Resume: AI Resume Tailoring &amp; Native MCP</title>
+  <meta name="description" content="One generic resume buries your best proof. Keep your career in one profile and tailor resumes for every job in seconds on the web or via Claude &amp; ChatGPT MCP.">
+    <link rel="canonical" href="https://perfect-resume.ai/">
+  <link rel="alternate" hreflang="en" href="https://perfect-resume.ai/">
+  <link rel="alternate" hreflang="es" href="https://perfect-resume.ai/es">
+  <link rel="alternate" hreflang="uk" href="https://perfect-resume.ai/uk">
+  <link rel="alternate" hreflang="fr" href="https://perfect-resume.ai/fr">
+  <link rel="alternate" hreflang="pt-BR" href="https://perfect-resume.ai/pt-br">
+  <link rel="alternate" hreflang="de" href="https://perfect-resume.ai/de">
+  <link rel="alternate" hreflang="ca" href="https://perfect-resume.ai/ca">
+  <link rel="alternate" hreflang="x-default" href="https://perfect-resume.ai/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Perfect Resume">
+  <meta property="og:title" content="Perfect Resume: AI Resume Tailoring &amp; Native MCP">
+  <meta property="og:description" content="One generic resume buries your best proof. Keep your career in one profile and tailor resumes for every job in seconds on the web or via Claude &amp; ChatGPT MCP.">
+  <meta property="og:url" content="https://perfect-resume.ai/">
+  <meta property="og:image" content="https://perfect-resume.ai/images/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Perfect Resume: AI resume tailoring from one master career profile">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Perfect Resume: AI Resume Tailoring &amp; Native MCP">
+  <meta name="twitter:description" content="One generic resume buries your best proof. Keep your career in one profile and tailor resumes for every job in seconds on the web or via Claude &amp; ChatGPT MCP.">
+  <meta name="twitter:image" content="https://perfect-resume.ai/images/og-default.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Perfect Resume",
+        "url": "https://perfect-resume.ai/",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Organization",
+        "name": "Perfect Resume",
+        "url": "https://perfect-resume.ai/",
+        "logo": "https://perfect-resume.ai/images/logo.png",
+        "founder": {
+          "@type": "Person",
+          "name": "Andriy",
+          "description": "Software engineer and co-founder of PortaOne (20+ years building telecom software for 90+ countries)."
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/perfect-resume-ai/",
+          "https://www.youtube.com/@PerfectResumeAI",
+          "https://www.facebook.com/profile.php?id=61596461582540"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Perfect Resume",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, Chrome, Edge, MCP",
+        "url": "https://perfect-resume.ai/",
+        "description": "AI resume tailoring platform that keeps your career in one master profile and builds tailored ATS-friendly resumes, cover letters, and interview prep via Web, Browser Extension, and native MCP.",
+        "offers": [
+          {"@type": "Offer", "name": "Starter", "price": "0", "priceCurrency": "USD"},
+          {"@type": "Offer", "name": "Silver", "price": "29", "priceCurrency": "USD"},
+          {"@type": "Offer", "name": "Gold", "price": "99", "priceCurrency": "USD"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23FFFFFF'/%3E%3Cpath d='M13 32h11M40 32h11' stroke='%230B1220' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M22 14A20 20 0 1 0 42 14' fill='none' stroke='%230B1220' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M32 54V22' stroke='%230B1220' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M32 8L41.5 25L32 21L22.5 25Z' fill='%23E85A00'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ukraine Ribbon -->
+  <div class="ua-strip">
+    <div class="ua-strip__in">
+      <span><span class="ua-flag" aria-hidden="true"><i></i><i></i></span><strong>Free Gold access for 6&nbsp;months</strong> for Ukrainians. No credit card needed. Sign up by December&nbsp;31,&nbsp;2026.</span>
+      <a href="https://perfect-resume.ai/early-access-ukrainians">Ukraine Gold access details &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Header (Non-sticky, Swiss Utility Bar) -->
+  <header class="hdr">
+    <div class="frame pad hdr__in">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M9 32h11M44 32h11" stroke="#384152" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M21.5 13.8A21 21 0 1 0 42.5 13.8" fill="none" stroke="#384152" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M32 58V22" stroke="#384152" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M32 6L43 26L32 21.5L21 26Z" fill="#A67462"/>
+        </svg>
+        <span class="brand__word">Perfect Resume</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="how-it-works.html">How it works</a>
+        <a href="https://perfect-resume.ai/features">Features</a>
+        <a href="https://perfect-resume.ai/pricing">Pricing</a>
+        <a href="https://perfect-resume.ai/guides">Guides</a>
+        <a href="https://perfect-resume.ai/faq">FAQ</a>
+      </nav>
+
+      <div class="hdr-right">
+        <button class="lang-btn" type="button">EN</button>
+        <a class="hdr-login" href="app.html">Log in</a>
+        <a class="btn btn--sm btn--ink" href="https://perfect-resume.ai/register">Start free</a>
+      </div>
+
+      <button class="mob-btn" type="button" data-mob-btn aria-expanded="false" aria-label="Open menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+
+    <div class="mob-menu" data-mob-menu>
+      <div class="mob-menu__links">
+        <a href="index.html" class="is-active">Home</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="https://perfect-resume.ai/features">Features</a>
+        <a href="https://perfect-resume.ai/pricing">Pricing</a>
+        <a href="https://perfect-resume.ai/guides">Guides</a>
+        <a href="https://perfect-resume.ai/faq">FAQ</a>
+      </div>
+      <div class="mob-menu__cta">
+        <a class="btn btn--sm btn--outline" href="app.html">Log in</a>
+        <a class="btn btn--sm btn--ink" href="https://perfect-resume.ai/register">Start free</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="frame">
+
+    <!-- HERO STATEMENT + INTEGRATED LIVE DIFF WORKSPACE -->
+    <section class="band">
+      <div class="hero-top">
+        <div>
+          <div class="hero-tag">
+            <i aria-hidden="true"></i>
+            <span>Tailored resumes get nearly 2&times; more interviews (<a class="link-u" href="https://huntr.co/research/job-search-trends-q2-2026" target="_blank" rel="noopener">Huntr Q2&nbsp;2026</a>)</span>
+          </div>
+          <h1 class="h1">
+            Get noticed.<br>
+            Get invited to interview.<br>
+            <span>Get your dream job.</span>
+          </h1>
+        </div>
+
+        <div class="hero-right">
+          <p class="lead">
+            <strong>One generic resume buries what each hiring manager looks for, and rewriting it by hand takes hours.</strong> Keep your whole career in one profile and get a resume tailored to each role in seconds, in the web app or straight inside <strong>Claude &amp; ChatGPT via MCP</strong>.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn--lg btn--ink" href="https://perfect-resume.ai/register">
+              Start free
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn--lg btn--outline" href="how-it-works.html">See how it works</a>
+          </div>
+          <div class="mcp-pill-card">
+            <b>MCP</b>
+            <span><strong>Works inside Claude, ChatGPT &amp; Cursor</strong>: drop a job link in chat, get a tailored PDF.</span>
+          </div>
+          <div class="meta-line">
+            <span>Free Starter plan</span>
+            <span>No credit card</span>
+            <span>Web + Extension included</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Diff Inspector Bar -->
+      <div class="workspace-bar">
+        <div class="ws-left">
+          <span class="mono" style="color:var(--ink-3);">TARGET_JOB:</span>
+          <strong data-role-label>Operations Lead at Northwind</strong>
+          <span class="chips" data-role-reqs>
+            <span class="badge badge--neutral">Supplier management</span>
+            <span class="badge badge--neutral">Monthly reporting</span>
+            <span class="badge badge--neutral">Forecasting</span>
+          </span>
+        </div>
+
+        <div class="seg" role="tablist" aria-label="Switch target role">
+          <button type="button" class="is-active" data-diff-role="northwind">Northwind</button>
+          <button type="button" data-diff-role="kestrel">Kestrel</button>
+        </div>
+      </div>
+
+      <!-- Side-by-side Diff -->
+      <div class="diff-grid">
+        <div class="diff-col diff-col--before">
+          <div class="diff-head">
+            <span class="diff-head__title">Before &middot; One resume for every job</span>
+            <span class="badge badge--neutral">Matching lines buried</span>
+          </div>
+          <div class="diff-person">Alex Moreno <span>Generic_CV.pdf</span></div>
+          <ul class="diff-list" data-before-list>
+            <li><span class="ln">01</span><span>Coordinated the quarterly all-hands logistics.</span></li>
+            <li><span class="ln">02</span><span>Maintained the team wiki and onboarding docs.</span></li>
+            <li class="is-buried"><span class="ln">03</span><span>Led the move of 40 suppliers to one ordering system.</span></li>
+            <li><span class="ln">04</span><span>Ran the office relocation project.</span></li>
+            <li><span class="ln">05</span><span>Organised vendor demos for the IT team.</span></li>
+            <li class="is-buried"><span class="ln">06</span><span>Rebuilt the monthly reporting, so Finance closes two days earlier.</span></li>
+            <li class="is-faded"><span class="ln">07</span><span>Answered internal helpdesk tickets.</span></li>
+            <li class="is-buried"><span class="ln">08</span><span>Built the demand forecast used by purchasing.</span></li>
+          </ul>
+          <div class="diff-note diff-note--warn" data-before-note>Flag: Forecasting sits on line 08, below the recruiter skim line.</div>
+        </div>
+
+        <div class="diff-col diff-col--after">
+          <div class="diff-head">
+            <span class="diff-head__title">After &middot; Assembled for this role</span>
+            <span class="badge badge--ok" data-after-badge>Good match &middot; 5/6 must-haves</span>
+          </div>
+          <div class="diff-person">Alex Moreno <span>Tailored_Northwind.pdf</span></div>
+          <ul class="diff-list" data-after-list>
+            <li class="is-promoted"><span class="ln">01</span><span>Led the move of 40 suppliers to one ordering system.</span></li>
+            <li class="is-promoted"><span class="ln">02</span><span>Built the demand forecast used by purchasing.</span></li>
+            <li class="is-promoted"><span class="ln">03</span><span>Rebuilt the monthly reporting, so Finance closes two days earlier.</span></li>
+          </ul>
+          <div class="diff-skills">
+            <strong>Skills surfaced:</strong> <span data-after-skills>Supplier management, Forecasting, Excel, SQL</span>
+          </div>
+          <div class="diff-note diff-note--ok" data-after-note>Same career. What Northwind asks for, promoted to lines 01&ndash;03.</div>
+        </div>
+      </div>
+
+      <!-- 4-Column Spec Bar -->
+      <div class="spec-row">
+        <div class="spec-cell">
+          <div class="spec-cell__k">Architecture</div>
+          <div class="spec-cell__v">Profile-first &middot; Native MCP + Web</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-cell__k">Output format</div>
+          <div class="spec-cell__v">ATS PDF &amp; DOCX &middot; 39 languages</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-cell__k">Transparency</div>
+          <div class="spec-cell__v">Glass-box rationale &middot; zero fake scores</div>
+        </div>
+        <div class="spec-cell">
+          <div class="spec-cell__k">Deliverable kit</div>
+          <div class="spec-cell__v">Resume + Cover letter + Prep</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIORITY SECTION: PAIN OF REWRITING EVERY RESUME -> SOLVED BY PROFILE + MCP -->
+    <section class="band" id="why-mcp">
+      <div class="band-pad--sm">
+        <div class="idx"><b>[00]</b> Why job hunting burns you out</div>
+        <h2 class="h2">Tailoring every resume by hand takes hours. Sending one generic file gets silence.</h2>
+        <p class="lead" style="margin-top:12px;max-width:780px;">
+          You already have the experience, you just don&rsquo;t have an extra hour every evening to rewrite the same CV in another web editor. <strong>Build your career profile once</strong> and tailor from it wherever you already work: in the browser, via extension, or straight inside Claude &amp; ChatGPT via MCP.
+        </p>
+      </div>
+
+      <div class="mcp-split">
+        <div class="mcp-col mcp-col--old">
+          <span class="badge badge--neutral">What happens today</span>
+          <h3 style="margin-top:12px;font-size:20px;font-weight:700;letter-spacing:-0.02em;">Your best experience gets missed, or you lose your evenings.</h3>
+          <ul class="mcp-list">
+            <li><span class="mono" style="color:var(--ink-4);">&minus;</span><span><strong>Buried proof:</strong> the exact skill a hiring manager wants sits on line&nbsp;8, below where a quick skim stops.</span></li>
+            <li><span class="mono" style="color:var(--ink-4);">&minus;</span><span><strong>Endless re-editing:</strong> every new role means opening another resume builder, cutting old lines, and starting over.</span></li>
+            <li><span class="mono" style="color:var(--ink-4);">&minus;</span><span><strong>Anxiety about AI fluff:</strong> generic rewrites sound fake or sneak in numbers you never achieved.</span></li>
+            <li><span class="mono" style="color:var(--ink-4);">&minus;</span><span><strong>Wasted applications:</strong> applying blind without knowing which must-haves you actually cover.</span></li>
+          </ul>
+        </div>
+
+        <div class="mcp-col mcp-col--new">
+          <span class="badge badge--blue">With Perfect Resume (Web + MCP)</span>
+          <h3 style="margin-top:12px;font-size:20px;font-weight:700;letter-spacing:-0.02em;">Drop a job link. Get a focused, honest resume in a minute.</h3>
+          <ul class="mcp-list">
+            <li><span class="mono" style="color:var(--ok);font-weight:700;">+</span><span><strong>What this job asks for, right on top:</strong> pulled from your master profile so recruiters see fit in the first 6&nbsp;seconds.</span></li>
+            <li><span class="mono" style="color:var(--ok);font-weight:700;">+</span><span><strong>Zero extra tabs when you use MCP:</strong> send the job link in Claude, ChatGPT, or Cursor, or log a new win in one sentence as soon as you ship it.</span></li>
+            <li><span class="mono" style="color:var(--ok);font-weight:700;">+</span><span><strong>Every claim stays yours:</strong> clear rationale for each bullet, honest match level, cover letter &amp; interview prep included.</span></li>
+          </ul>
+
+          <div class="mcp-demo">
+            <div class="mcp-demo__bar">
+              <span>CLAUDE / CHATGPT &middot; PERFECT RESUME MCP</span>
+              <span class="badge badge--ok">Connected</span>
+            </div>
+            <div class="mcp-demo__body">
+              <div class="mcp-msg mcp-msg--user">&ldquo;Tailor my resume for this Operations Lead role at Northwind and add my Q4 supplier consolidation win to my profile.&rdquo;</div>
+              <div class="mcp-msg mcp-msg--tool">&rarr; perfect_resume.add_achievement() &middot; perfect_resume.tailor_resume(url)</div>
+              <div class="mcp-msg mcp-msg--res"><strong>Ready (Good match &middot; 5/6 must-haves):</strong> Tailored PDF, Northwind cover letter &amp; 8 interview prep questions generated, with zero invented claims.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 01: SCREENING & RECRUITER -->
+    <section class="band">
+      <div class="band-pad--sm">
+        <div class="idx"><b>[01]</b> Why tailoring works</div>
+        <h2 class="h2">Software screens your resume. Then a person skims it.</h2>
+      </div>
+
+      <div class="grid-2">
+        <article class="grid-2__cell">
+          <div>
+            <div class="mono" style="font-size:12px;color:var(--ink-3);margin-bottom:8px;">STAGE A &middot; FILTERING &amp; RANKING</div>
+            <h3>Pass the screening on real requirements</h3>
+            <p>Before a person reads it, your resume goes through a basic screening: keyword search in an older applicant system or AI ranking in a newer one. Either way, it checks your resume against this job&rsquo;s requirements, and you need to pass it to be seen.</p>
+          </div>
+          <div class="mini-panel" aria-hidden="true">
+            <div class="mini-panel__bar"><span>ATS / AI REQUIREMENT MAP</span><span class="badge badge--ok">Passed</span></div>
+            <div class="mini-panel__body">
+              <div class="kv-row"><span>Supplier management</span><span class="badge badge--ok">Line 01</span></div>
+              <div class="kv-row"><span>Demand forecasting</span><span class="badge badge--ok">Line 02</span></div>
+              <div class="kv-row"><span>Monthly financial reporting</span><span class="badge badge--ok">Line 03</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="grid-2__cell">
+          <div>
+            <div class="mono" style="font-size:12px;color:var(--ink-3);margin-bottom:8px;">STAGE B &middot; HUMAN SKIM</div>
+            <h3>Win the first six seconds at the top</h3>
+            <p>A recruiter handles hundreds of resumes a day, so nobody reads yours in full: they skim from the top and move on if they don&rsquo;t immediately see what they need. <strong>What this job asks for has to be the first thing they see, not the twelfth.</strong></p>
+          </div>
+          <div class="mini-panel" aria-hidden="true">
+            <div class="mini-panel__bar"><span>TOP-THIRD SKIM WINDOW</span><span class="badge badge--neutral">Page 1</span></div>
+            <div class="mini-panel__body">
+              <div class="skim-box">
+                <span>VISIBLE IMMEDIATELY: MATCHING OUTCOMES</span>
+                <div class="bar-ln" style="width:92%"></div>
+                <div class="bar-ln" style="width:83%"></div>
+                <div class="bar-ln" style="width:88%"></div>
+              </div>
+              <div class="skim-fade">
+                <div class="bar-ln" style="width:74%"></div>
+                <div class="bar-ln" style="width:58%"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="floor-bar">
+        <span><strong>Your PDF is ATS-friendly, but that&rsquo;s the floor, not the goal.</strong> The goal is to be noticed and invited to the interview.</span>
+        <a class="link-u" href="https://perfect-resume.ai/tailoring-cv-ai-screening">Research: Tailoring your CV in the era of AI screening &rarr;</a>
+      </div>
+    </section>
+
+    <!-- SECTION 02: HOW IT WORKS (5-ROW LEDGER) -->
+    <section class="band" id="how">
+      <div class="band-pad--sm">
+        <div class="idx"><b>[02]</b> The workflow</div>
+        <h2 class="h2">Five steps. Import once, compound forever.</h2>
+      </div>
+
+      <div class="wf-row">
+        <div class="wf-num">01 / 05</div>
+        <div>
+          <h3>Upload the resume you have</h3>
+          <p>We parse it into a structured career profile: positions, bullets, skills, and education. Takes under two&nbsp;minutes.</p>
+        </div>
+        <div class="wf-out">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="mono" style="font-size:12px;color:var(--ink);">Alex_Moreno_2026.pdf</span>
+            <span class="badge badge--ok">Parsed</span>
+          </div>
+          <div class="chips">
+            <span class="badge badge--neutral">4 positions</span>
+            <span class="badge badge--neutral">19 bullets</span>
+            <span class="badge badge--neutral">24 skills</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="wf-row">
+        <div class="wf-num">02 / 05</div>
+        <div>
+          <h3>Strengthen your bullets once</h3>
+          <p>Every bullet has two parts: what you did, and what improved. AI writes the sentence from your own answers; you approve before saving.</p>
+        </div>
+        <div class="wf-out">
+          <div class="chips">
+            <span class="badge badge--warn">Add a result</span>
+            <span class="badge badge--blue">Could be stronger</span>
+            <span class="badge badge--ok">Ready</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="wf-row">
+        <div class="wf-num">03 / 05</div>
+        <div>
+          <h3>Store what never fit on one page</h3>
+          <p>Skills, tools, projects, and older results you cut to stay concise. Each tailored resume pulls only what its job asks for.</p>
+        </div>
+        <div class="wf-out">
+          <div class="chips">
+            <span class="badge badge--neutral">+ supplier audits</span>
+            <span class="badge badge--neutral">+ Power BI</span>
+            <span class="badge badge--neutral">+ 2019 warehouse move</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="wf-row">
+        <div class="wf-num">04 / 05</div>
+        <div>
+          <h3>Add a job you want</h3>
+          <p>Paste the URL or description. See exact must-have and nice-to-have coverage, plus posting terms your profile doesn&rsquo;t mention yet.</p>
+        </div>
+        <div class="wf-out">
+          <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
+            <strong style="color:var(--ink);">Northwind &middot; Operations Lead</strong>
+            <span class="badge badge--ok">Good match</span>
+          </div>
+          <div><strong>6 must-haves:</strong> 5 fully, 1 partly &middot; <strong>4 nice-to-haves:</strong> 2 fully</div>
+          <div style="font-size:12px;color:var(--ink-3);margin-top:3px;">Missing: Pricing, Budget ownership</div>
+        </div>
+      </div>
+
+      <div class="wf-row">
+        <div class="wf-num">05 / 05</div>
+        <div>
+          <h3>Export the tailored application kit</h3>
+          <p>Clean ATS-friendly PDF with relevant experience on top, plus a matching cover letter and role-specific interview prep.</p>
+        </div>
+        <div class="wf-out">
+          <div class="file-line"><span class="badge badge--signal">PDF</span><span>Alex Moreno CV - Operations Lead at Northwind.pdf</span></div>
+          <div class="file-line"><span class="badge badge--blue">DOC</span><span>Cover letter for Northwind</span></div>
+          <div class="file-line"><span class="badge badge--ok">PREP</span><span>Interview prep: 8 role-specific questions</span></div>
+        </div>
+      </div>
+
+      <div class="floor-bar">
+        <span>Want to inspect all three stages in detail? <a class="link-u" href="how-it-works.html">Open How It Works &rarr;</a></span>
+        <span>Doing it manually? <a class="link-u" href="https://perfect-resume.ai/tailor-resume-to-job-description">Guide: How to tailor a resume</a></span>
+      </div>
+    </section>
+
+    <!-- SECTION 03: WHERE YOUR PROFILE WORKS (Web + Extension + MCP Concept) -->
+    <section class="band">
+      <div class="band-pad--sm">
+        <div class="idx"><b>[03]</b> Fits how experienced pros work</div>
+        <h2 class="h2">One career profile across web, browser &amp; AI&nbsp;agents</h2>
+      </div>
+
+      <div class="surface-grid">
+        <div class="surface-col">
+          <div>
+            <span class="badge badge--neutral">Web workspace</span>
+            <h3>Curate &amp; inspect in full control</h3>
+            <p>Review bullet quality checks, compare must-haves vs. nice-to-haves, inspect the glass-box rationale, and download clean PDF or DOCX files.</p>
+          </div>
+          <div class="code-card">
+            <span class="c">// Master profile status</span><br>
+            positions: <span class="s">4</span> &middot; bullets: <span class="s">19</span><br>
+            ready_to_use: <span class="k">17 / 19</span>
+          </div>
+        </div>
+
+        <div class="surface-col">
+          <div>
+            <span class="badge badge--neutral">Chrome &amp; Edge</span>
+            <h3>Capture any job board in one click</h3>
+            <p>Stop copying descriptions by hand. Capture roles straight from LinkedIn, Indeed, Glassdoor, Greenhouse, Lever, and Workday.</p>
+          </div>
+          <div class="chips">
+            <span class="badge badge--neutral">LinkedIn</span>
+            <span class="badge badge--neutral">Greenhouse</span>
+            <span class="badge badge--neutral">Lever</span>
+            <span class="badge badge--neutral">Workday</span>
+            <span class="badge badge--neutral">Indeed</span>
+          </div>
+        </div>
+
+        <div class="surface-col surface-col--mcp">
+          <div>
+            <span class="badge badge--blue">MCP Connector &middot; Concept</span>
+            <h3>Use inside Claude, ChatGPT or Cursor</h3>
+            <p>Update your career profile as you ship projects and generate tailored resumes straight from the AI chat you already use every day.</p>
+          </div>
+          <div class="code-card">
+            <span class="c"># Connected via MCP</span><br>
+            <span class="k">add_achievement</span>(<span class="s">"40 suppliers migrated"</span>)<br>
+            <span class="k">tailor_resume</span>(job_url=<span class="s">"northwind/ops"</span>)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: ONE PROFILE -> MANY RESUMES -->
+    <section class="band">
+      <div class="band-pad--sm">
+        <div class="idx"><b>[04]</b> Compounding architecture</div>
+        <h2 class="h2">One profile. A different resume for every job.</h2>
+      </div>
+
+      <div class="arch-bar">
+        <span>Highlight a target role to trace which blocks Perfect Resume pulls from the same master profile:</span>
+        <div class="seg" role="tablist">
+          <button type="button" class="is-active" data-arch="a">Job A &middot; Ops Lead</button>
+          <button type="button" data-arch="b">Job B &middot; Supply Analyst</button>
+          <button type="button" data-arch="all">Both</button>
+        </div>
+      </div>
+
+      <div class="arch-cols">
+        <div class="a-box">
+          <span class="badge badge--neutral">Input</span>
+          <h3>Original CV</h3>
+          <p>Imported once via PDF, DOCX, or text.</p>
+        </div>
+
+        <div class="a-arr" aria-hidden="true">&rarr;</div>
+
+        <div class="a-box a-box--master">
+          <span class="badge badge--blue">Master profile</span>
+          <h3>Structured &amp; reusable</h3>
+          <p>Every refined bullet and skill stays ready.</p>
+          <div class="a-tags">
+            <span class="a-tag" data-tags="a">40-supplier move</span>
+            <span class="a-tag" data-tags="a,b">Demand forecasting</span>
+            <span class="a-tag" data-tags="a">Monthly close -2d</span>
+            <span class="a-tag" data-tags="b">Power BI</span>
+            <span class="a-tag" data-tags="b">SQL models</span>
+            <span class="a-tag" data-tags="a">Warehouse move</span>
+          </div>
+        </div>
+
+        <div class="a-arr" aria-hidden="true">&rarr;</div>
+
+        <div class="a-outs">
+          <div class="a-out" data-out="a">
+            <div class="a-out__top"><strong>Job A &middot; Operations Lead</strong><span class="badge badge--signal">Tailored A</span></div>
+            <p>Leads with supplier migration, faster monthly close, and warehouse move.</p>
+          </div>
+          <div class="a-out" data-out="b">
+            <div class="a-out__top"><strong>Job B &middot; Supply Chain Analyst</strong><span class="badge badge--blue">Tailored B</span></div>
+            <p>Leads with demand forecasting, Power BI dashboards, and SQL models.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: AND WITH EVERY RESUME (6-Cell Swiss Matrix) -->
+    <section class="band">
+      <div class="band-pad--sm">
+        <div class="idx"><b>[05]</b> Every application includes</div>
+        <h2 class="h2">What you get with every tailored resume</h2>
+      </div>
+
+      <div class="cap-grid">
+        <article class="cap-cell">
+          <div>
+            <h3>Bullets that say what changed</h3>
+            <p>Most resumes list duties without outcomes. Every bullet here pairs what you did with what improved, strictly from your own facts.</p>
+          </div>
+          <div class="word-panel">
+            <span style="background:var(--blue-bg);color:var(--blue);padding:2px 6px;border-radius:4px;font-weight:600;">Rebuilt the monthly reporting,</span>
+            <span style="background:var(--ok-bg);color:var(--ok);padding:2px 6px;border-radius:4px;font-weight:600;">so Finance closes two&nbsp;days earlier.</span>
+          </div>
+        </article>
+
+        <article class="cap-cell">
+          <div>
+            <h3>The posting&rsquo;s words for what you already have</h3>
+            <p>Your profile says <strong>Scrum</strong>; the posting asks for <strong>Agile</strong>. You decide how it appears on this resume:</p>
+          </div>
+          <div class="word-panel">
+            <div class="word-panel__txt">&ldquo;Led two <mark data-w-target>Scrum (Agile)</mark> delivery teams across three product launches.&rdquo;</div>
+            <div class="word-choices">
+              <button type="button" class="w-btn" data-w="Agile">Use &ldquo;Agile&rdquo;</button>
+              <button type="button" class="w-btn is-selected" data-w="Scrum (Agile)">Use &ldquo;Scrum (Agile)&rdquo;</button>
+              <button type="button" class="w-btn" data-w="Scrum">Keep &ldquo;Scrum&rdquo;</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="cap-cell">
+          <div>
+            <h3>An honest match level</h3>
+            <p>Excellent, good, fair, or poor, backed by explicit must-haves and missing terms. <strong>No fake percentage to chase.</strong></p>
+          </div>
+          <div class="tiers">
+            <div class="tier">Poor</div>
+            <div class="tier">Fair</div>
+            <div class="tier is-lit">Good &check;</div>
+            <div class="tier">Excellent</div>
+          </div>
+        </article>
+
+        <article class="cap-cell">
+          <div>
+            <h3>A focused, single-column PDF</h3>
+            <p>Only the most relevant positions, bullets, and skills make the cut so the document stays tight, clean, and effortless to skim.</p>
+          </div>
+          <div class="chips">
+            <span class="badge badge--neutral">Single-column layout</span>
+            <span class="badge badge--neutral">Standard fonts</span>
+            <span class="badge badge--neutral">ATS-readable text</span>
+          </div>
+        </article>
+
+        <article class="cap-cell">
+          <div>
+            <h3>Cover letter for each role</h3>
+            <p>Drafted from the exact same profile, mirroring your tailored resume&rsquo;s positioning around what this employer asked for.</p>
+          </div>
+        </article>
+
+        <article class="cap-cell">
+          <div>
+            <h3>Role-specific interview prep</h3>
+            <p>Likely interview questions for this posting paired with talking points pulled directly from your own achievements and flagged gaps.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 06: WHAT WE WON'T DO (4-Column Precision Ledger) -->
+    <section class="band band--subtle">
+      <div class="band-pad--sm">
+        <div class="idx"><b>[06]</b> Hard boundaries</div>
+        <h2 class="h2">What we won&rsquo;t do</h2>
+      </div>
+
+      <div class="rules-grid">
+        <div class="rule-cell">
+          <div class="rule-x">&times;</div>
+          <h3>No invented results</h3>
+          <p>Any number or claim not present in your answers is flagged for you to verify before saving.</p>
+        </div>
+        <div class="rule-cell">
+          <div class="rule-x">&times;</div>
+          <h3>No fake match score</h3>
+          <p>No recruiter ever sees a scanner percentage, so we show real requirement coverage instead.</p>
+        </div>
+        <div class="rule-cell">
+          <div class="rule-x">&times;</div>
+          <h3>No keyword stuffing</h3>
+          <p>The posting&rsquo;s wording goes where your experience already says it, once and cleanly.</p>
+        </div>
+        <div class="rule-cell">
+          <div class="rule-x">&times;</div>
+          <h3>No auto-applying</h3>
+          <p>You decide which roles are worth your time. A poor match is called a poor match.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="cta-band">
+      <div>
+        <h2>Stop sending one resume to every job.</h2>
+        <p>Upload the one you have and see your first tailored resume in under two&nbsp;minutes.</p>
+      </div>
+      <div>
+        <div class="cta-row">
+          <a class="btn btn--lg btn--ink" href="https://perfect-resume.ai/register">Start free &rarr;</a>
+          <a class="btn btn--lg btn--outline" href="https://perfect-resume.ai/pricing">See plans ($0 / $29 / $99)</a>
+        </div>
+        <div class="meta-line" style="margin-top:10px;">Free Starter plan &middot; No credit card required</div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="ftr">
+    <div class="frame">
+      <div class="ftr__grid">
+        <div class="ftr__brand">
+          <a class="brand" href="index.html">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M9 32h11M44 32h11" stroke="#384152" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M21.5 13.8A21 21 0 1 0 42.5 13.8" fill="none" stroke="#384152" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M32 58V22" stroke="#384152" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M32 6L43 26L32 21.5L21 26Z" fill="#A67462"/>
+            </svg>
+            <span class="brand__word">Perfect Resume</span>
+          </a>
+          <p>A tailored resume for each job you apply to, built from your whole career: not one generic resume that buries what a company is looking for.</p>
+        </div>
+
+        <div class="ftr__col">
+          <p class="ftr-h">Product</p>
+          <ul>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="https://perfect-resume.ai/features">Features</a></li>
+            <li><a href="https://perfect-resume.ai/pricing">Pricing</a></li>
+            <li><a href="https://perfect-resume.ai/faq">FAQ</a></li>
+            <li><a href="https://perfect-resume.ai/browser-extension">Browser extension</a></li>
+            <li><a href="https://perfect-resume.ai/spread-the-word">Spread the word</a></li>
+          </ul>
+        </div>
+
+        <div class="ftr__col">
+          <p class="ftr-h">Guides</p>
+          <ul>
+            <li><a href="https://perfect-resume.ai/guides">Guides for job seekers</a></li>
+            <li><a href="https://perfect-resume.ai/tailor-resume-to-job-description">How to tailor a resume</a></li>
+            <li><a href="https://perfect-resume.ai/tailoring-cv-ai-screening">Tailoring for AI screening</a></li>
+          </ul>
+        </div>
+
+        <div class="ftr__col">
+          <p class="ftr-h">Company</p>
+          <ul>
+            <li><a href="https://perfect-resume.ai/about">About</a></li>
+            <li><a href="https://perfect-resume.ai/contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="ftr__col">
+          <p class="ftr-h">Legal</p>
+          <ul>
+            <li><a href="https://perfect-resume.ai/legal/terms-of-service">Terms of Service</a></li>
+            <li><a href="https://perfect-resume.ai/legal/privacy-policy">Privacy Policy</a></li>
+            <li><a href="https://perfect-resume.ai/legal/cookie-policy">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ftr__bot">
+        <span>&copy; 2026 Perfect Resume. All rights reserved.</span>
+        <div class="ftr__socials">
+          <a href="https://www.linkedin.com/company/perfect-resume-ai/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.youtube.com/@PerfectResumeAI" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.facebook.com/profile.php?id=61596461582540" target="_blank" rel="noopener">Facebook</a>
+          <button class="lang-btn" type="button">English</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

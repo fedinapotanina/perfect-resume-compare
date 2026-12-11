@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfect Resume - Карусель вариантов хиро и 7 конкурентов</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23FCFBF9'/%3E%3Cpath d='M13 32h11M40 32h11' stroke='%23384152' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M22 14A20 20 0 1 0 42 14' fill='none' stroke='%23384152' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M32 54V22' stroke='%23384152' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M32 8L41.5 25L32 21L22.5 25Z' fill='%23A67462'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="wrap">
+    <header class="page-head">
+      <div class="kicker">Visual benchmark &middot; 1440&times;900</div>
+      <h1>Perfect Resume: от «как есть» к вариантам 1&ndash;2&ndash;3 + 7&nbsp;конкурентов</h1>
+      <p>В первом экране сохранена главная человеческая боль соискателя (<strong>Get noticed. Get invited to interview. Get your dream job.</strong>), а MCP встроен как снятие второй боли: не переписывать резюме руками каждый вечер. Мотай карусель стрелками или клавишами <code>&larr;</code> <code>&rarr;</code>.</p>
+    </header>
+
+    <!-- BLOCK 1: INTERACTIVE CAROUSEL (Как есть -> 1 -> 2 -> 3) -->
+    <section class="sec" id="carousel">
+      <div class="car-controls">
+        <div class="car-tabs" role="tablist" aria-label="Выбор варианта хиро">
+          <button type="button" class="car-tab is-active" data-slide-to="0"><b>0</b> Как есть</button>
+          <button type="button" class="car-tab" data-slide-to="1"><b>1</b> Вариант 1 &middot; Журнальный</button>
+          <button type="button" class="car-tab" data-slide-to="2"><b>2</b> Вариант 2 &middot; Светлый SaaS</button>
+          <button type="button" class="car-tab" data-slide-to="3"><b>3</b> Вариант 3 &middot; Под ЦА 5+</button>
+        </div>
+
+        <div class="car-arrows">
+          <button type="button" class="car-nav-btn" data-prev>&larr; Назад</button>
+          <span class="car-counter" data-counter>1 / 4</span>
+          <button type="button" class="car-nav-btn" data-next>Дальше &rarr;</button>
+        </div>
+      </div>
+
+      <div class="car-stage">
+
+        <!-- Slide 0: Current -->
+        <article class="car-slide is-active" data-slide="0">
+          <div class="car-slide__bar">
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+              <strong>0. Как сейчас · perfect-resume.ai</strong>
+              <span class="badge badge--now">Сейчас на бою</span>
+            </div>
+            <a class="mini-link" href="https://perfect-resume.ai/" target="_blank" rel="noopener">Открыть живой сайт &nearr;</a>
+          </div>
+          <div class="car-img-wrap" data-zoom data-title="0. Как сейчас - perfect-resume.ai">
+            <img src="img/pr-current.png" alt="Текущий первый экран perfect-resume.ai">
+            <button type="button" class="car-side-btn car-side-btn--prev" data-prev aria-label="Предыдущий">&larr;</button>
+            <button type="button" class="car-side-btn car-side-btn--next" data-next aria-label="Следующий">&rarr;</button>
+          </div>
+          <div class="car-slide__foot">
+            <span>Синяя шапка съедает логотип, сжатый Oswald, визуально выглядит как сырой прототип, хотя сам смысл и боль сильные.</span>
+          </div>
+        </article>
+
+        <!-- Slide 1: Variant 1 -->
+        <article class="car-slide" data-slide="1">
+          <div class="car-slide__bar">
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+              <strong>1. Вариант 1 · Журнально-инженерный (Fraunces + Plus Jakarta Sans)</strong>
+              <span class="badge badge--new">Наш концепт v1</span>
+            </div>
+            <div class="shot-links">
+              <a class="mini-link" href="v1-editorial/index.html" target="_blank">Главная</a>
+              <a class="mini-link" href="v1-editorial/how-it-works.html" target="_blank">How it works</a>
+              <a class="mini-link" href="v1-editorial/app.html" target="_blank">ЛК</a>
+            </div>
+          </div>
+          <div class="car-img-wrap" data-zoom data-title="1. Вариант 1 - журнально-инженерный">
+            <img src="img/pr-v1.png?v=8" alt="Вариант 1 - журнально-инженерный">
+            <button type="button" class="car-side-btn car-side-btn--prev" data-prev aria-label="Предыдущий">&larr;</button>
+            <button type="button" class="car-side-btn car-side-btn--next" data-next aria-label="Следующий">&rarr;</button>
+          </div>
+          <div class="car-slide__foot">
+            <span><strong>Тёплая бумага + засечки Fraunces</strong>: живой заголовок из боли соискателя, одно резюме не хоронит опыт, а MCP снимает рутину переписывания руками.</span>
+          </div>
+        </article>
+
+        <!-- Slide 2: Variant 2 -->
+        <article class="car-slide" data-slide="2">
+          <div class="car-slide__bar">
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+              <strong>2. Вариант 2 · Светлый продуктовый SaaS (macOS 27 / Onest)</strong>
+              <span class="badge badge--new">Наш концепт v2</span>
+            </div>
+            <div class="shot-links">
+              <a class="mini-link" href="v2-saas/index.html" target="_blank">Главная</a>
+              <a class="mini-link" href="v2-saas/how-it-works.html" target="_blank">How it works</a>
+              <a class="mini-link" href="v2-saas/app.html" target="_blank">ЛК</a>
+            </div>
+          </div>
+          <div class="car-img-wrap" data-zoom data-title="2. Вариант 2 - светлый продуктовый SaaS">
+            <img src="img/pr-v2.png?v=8" alt="Вариант 2 - светлый SaaS">
+            <button type="button" class="car-side-btn car-side-btn--prev" data-prev aria-label="Предыдущий">&larr;</button>
+            <button type="button" class="car-side-btn car-side-btn--next" data-next aria-label="Следующий">&rarr;</button>
+          </div>
+          <div class="car-slide__foot">
+            <span><strong>Воздух, стекло, капсульная навигация, Onest</strong>: свежий современный SaaS с фокусом на боль «тебя не зовут на интервью» и работу через веб или Claude/ChatGPT по MCP.</span>
+          </div>
+        </article>
+
+        <!-- Slide 3: Variant 3 -->
+        <article class="car-slide" data-slide="3">
+          <div class="car-slide__bar">
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+              <strong>3. Вариант 3 · Спокойный под ЦА 5+ лет (приглушённая палитра, Geist)</strong>
+              <span class="badge badge--new">Наш концепт v3</span>
+            </div>
+            <div class="shot-links">
+              <a class="mini-link" href="v3-executive/index.html" target="_blank">Главная</a>
+              <a class="mini-link" href="v3-executive/how-it-works.html" target="_blank">How it works</a>
+              <a class="mini-link" href="v3-executive/app.html" target="_blank">ЛК</a>
+            </div>
+          </div>
+          <div class="car-img-wrap" data-zoom data-title="3. Вариант 3 - спокойный под ЦА 5+ лет">
+            <img src="img/pr-v3.png?v=8" alt="Вариант 3 - спокойный под ЦА 5+ лет">
+            <button type="button" class="car-side-btn car-side-btn--prev" data-prev aria-label="Предыдущий">&larr;</button>
+            <button type="button" class="car-side-btn car-side-btn--next" data-next aria-label="Следующий">&rarr;</button>
+          </div>
+          <div class="car-slide__foot">
+            <span><strong>Тихий дорогой рабочий инструмент</strong> (тёплый камень + серо-синий, ноль пестроты): сильный заголовок от боли соискателя + diff-инспектор и MCP как экономия вечеров.</span>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="car-hint">
+        <span>Подсказка: мотай клавишами <code>&larr;</code> <code>&rarr;</code> на клавиатуре или кликай по кнопкам сверху.</span>
+        <span>Клик по самому скриншоту &rarr; полный экран</span>
+      </div>
+    </section>
+
+    <!-- BLOCK 2: 7 COMPETITORS -->
+    <section class="sec" id="competitors">
+      <div class="sec-head">
+        <h2>Хиро конкурентов (7&nbsp;живых сайтов, 1440&times;900)</h2>
+        <span>Teal закрыт Cloudflare 403, поэтому в выборке 7 доступных лидеров</span>
+      </div>
+
+      <div class="grid-2">
+        <article class="shot-card shot-card--highlight">
+          <div class="shot-bar">
+            <div class="shot-bar__left">
+              <strong>Rezi</strong>
+              <a class="shot-url" href="https://www.rezi.ai/" target="_blank" rel="noopener">rezi.ai</a>
+            </div>
+            <span class="badge badge--now">Уже есть Connect to Claude</span>
+          </div>
+          <div class="shot-frame" data-zoom data-title="Rezi - rezi.ai">
+            <img src="img/rezi.png" alt="Rezi hero">
+          </div>
+          <div class="shot-foot">
+            <strong>Уже выкатили Connect to Claude</strong> сверху, но внутри всё ещё шаблонный билдер и «Score resume (95%)», именно от этого мы отстроились в v1&ndash;v3.
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-bar">
+            <div class="shot-bar__left">
+              <strong>Simplify</strong>
+              <a class="shot-url" href="https://simplify.jobs/" target="_blank" rel="noopener">simplify.jobs</a>
+            </div>
+            <span class="badge badge--comp">Autopilot + 94%</span>
+          </div>
+          <div class="shot-frame" data-zoom data-title="Simplify - simplify.jobs">
+            <img src="img/simplify.png" alt="Simplify hero">
+          </div>
+          <div class="shot-foot">
+            Спокойный визуал (засечки + петроль), но ставка на автоотклик (Autopilot) и проценты 94%/92%.
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-bar">
+            <div class="shot-bar__left">
+              <strong>Jobscan</strong>
+              <a class="shot-url" href="https://www.jobscan.co/" target="_blank" rel="noopener">jobscan.co</a>
+            </div>
+            <span class="badge badge--comp">ATS Score 76%</span>
+          </div>
+          <div class="shot-frame" data-zoom data-title="Jobscan - jobscan.co">
+            <img src="img/jobscan.png" alt="Jobscan hero">
+          </div>
+          <div class="shot-foot">
+            Классика про «Exact ATS» и кольцо <strong>76% Match Rate</strong>, главный антипод честного подхода Perfect Resume.
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-bar">
+            <div class="shot-bar__left">
+              <strong>Huntr</strong>
+              <a class="shot-url" href="https://huntr.co/" target="_blank" rel="noopener">huntr.co</a>
+            </div>
+            <span class="badge badge--comp">Tracker + Tailor</span>
+          </div>
+          <div class="shot-frame" data-zoom data-title="Huntr - huntr.co">
+            <img src="img/huntr.png" alt="Huntr hero">
+          </div>
+          <div class="shot-foot">
+            Те самые, чьё исследование Q2&nbsp;2026 цитирует Perfect Resume. Визуально: яркий фиолетовый канбан-трекер.
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-bar">
+            <div class="shot-bar__left">
+              <strong>Enhancv</strong>
+              <a class="shot-url" href="https://enhancv.com/" target="_blank" rel="noopener">enhancv.com</a>
+            </div>
+            <span class="badge badge--comp">Шаблоны + Score</span>
+          </div>
+          <div class="shot-frame" data-zoom data-title="Enhancv - enhancv.com">
+            <img src="img/enhancv.png" alt="Enhancv hero">
+          </div>
+          <div class="shot-foot">
+            Мягкий градиент + 2-колоночный шаблон справа и кнопка <strong>Get Your Resume Score</strong>.
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-bar">
+            <div class="shot-bar__left">
+              <strong>Kickresume</strong>
+              <a class="shot-url" href="https://www.kickresume.com/" target="_blank" rel="noopener">kickresume.com</a>
+            </div>
+            <span class="badge badge--comp">Конструктор шаблонов</span>
+          </div>
+          <div class="shot-frame" data-zoom data-title="Kickresume - kickresume.com">
+            <img src="img/kickresume.png" alt="Kickresume hero">
+          </div>
+          <div class="shot-foot">
+            Чистый центрированный хиро с выбором цветов и шрифтов, фокус на вёрстке шаблона.
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <div class="shot-bar">
+            <div class="shot-bar__left">
+              <strong>FlowCV</strong>
+              <a class="shot-url" href="https://flowcv.com/" target="_blank" rel="noopener">flowcv.com</a>
+            </div>
+            <span class="badge badge--comp">Бесплатный билдер</span>
+          </div>
+          <div class="shot-frame" data-zoom data-title="FlowCV - flowcv.com">
+            <img src="img/flowcv.png" alt="FlowCV hero">
+          </div>
+          <div class="shot-foot">
+            Спокойный тёплый фон, ставка на «100% free forever» и отзывы из TikTok / Product Hunt.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="page-foot">
+      <span>Perfect Resume &middot; Карусель хиро и бенчмарк конкурентов</span>
+      <span>PNG 1440&times;900: <code>~/Downloads/perfect-resume/heroes-compare/img/</code></span>
+    </footer>
+  </div>
+
+  <!-- Fullscreen Lightbox -->
+  <div class="lb" data-lb role="dialog" aria-modal="true" aria-label="Увеличенный скриншот">
+    <div class="lb__top">
+      <div class="lb__title" data-lb-title></div>
+      <button type="button" class="lb__close" data-lb-close>Закрыть (Esc)</button>
+    </div>
+    <img src="" alt="" data-lb-img>
+  </div>
+
+  <script>
+    (() => {
+      // Carousel: 0 (Как есть) -> 1 -> 2 -> 3
+      const slides = [...document.querySelectorAll('[data-slide]')];
+      const tabs = [...document.querySelectorAll('[data-slide-to]')];
+      const counter = document.querySelector('[data-counter]');
+      let cur = 0;
+
+      const show = (idx) => {
+        cur = (idx + slides.length) % slides.length;
+        slides.forEach((s, i) => s.classList.toggle('is-active', i === cur));
+        tabs.forEach((t, i) => t.classList.toggle('is-active', i === cur));
+        if (counter) counter.textContent = `${cur + 1} / ${slides.length}`;
+      };
+
+      tabs.forEach((t) => t.addEventListener('click', () => show(Number(t.dataset.slideTo))));
+      document.querySelectorAll('[data-prev]').forEach((b) => {
+        b.addEventListener('click', (e) => { e.stopPropagation(); show(cur - 1); });
+      });
+      document.querySelectorAll('[data-next]').forEach((b) => {
+        b.addEventListener('click', (e) => { e.stopPropagation(); show(cur + 1); });
+      });
+
+      // Keyboard arrows
+      document.addEventListener('keydown', (e) => {
+        if (lb && lb.classList.contains('is-open')) {
+          if (e.key === 'Escape') closeLb();
+          return;
+        }
+        if (e.key === 'ArrowRight') show(cur + 1);
+        if (e.key === 'ArrowLeft') show(cur - 1);
+      });
+
+      // Lightbox
+      const lb = document.querySelector('[data-lb]');
+      const lbImg = document.querySelector('[data-lb-img]');
+      const lbTitle = document.querySelector('[data-lb-title]');
+      const closeLb = () => lb.classList.remove('is-open');
+
+      document.querySelectorAll('[data-zoom]').forEach((box) => {
+        box.addEventListener('click', () => {
+          const img = box.querySelector('img');
+          if (!img) return;
+          lbImg.src = img.src;
+          lbImg.alt = img.alt;
+          lbTitle.textContent = box.dataset.title || '';
+          lb.classList.add('is-open');
+        });
+      });
+      document.querySelector('[data-lb-close]')?.addEventListener('click', closeLb);
+      lb?.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+
+      // Localhost autoreload
+      if (location.protocol === 'http:' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+        let seen = null;
+        setInterval(async () => {
+          try {
+            const r = await fetch(location.href, { method: 'HEAD', cache: 'no-store' });
+            const m = r.headers.get('last-modified');
+            if (seen && m && m !== seen) location.reload();
+            seen = m;
+          } catch (e) {}
+        }, 1500);
+      }
+    })();
+  </script>
+</body>
+</html>

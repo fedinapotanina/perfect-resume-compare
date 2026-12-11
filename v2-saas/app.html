@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workspace - Perfect Resume</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23FFFFFF'/%3E%3Cpath d='M13 32h11M40 32h11' stroke='%231D5BFF' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M22 14A20 20 0 1 0 42 14' fill='none' stroke='%231D5BFF' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M32 54V22' stroke='%231D5BFF' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M32 8L41.5 25L32 21L22.5 25Z' fill='%23FF6B00'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lk.css">
+</head>
+<body>
+
+  <!-- Mobile Header -->
+  <div class="lk-mob-bar">
+    <a class="lk-brand" href="index.html" style="padding:0;">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M9 32h11M44 32h11" stroke="#1D5BFF" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M21.5 13.8A21 21 0 1 0 42.5 13.8" fill="none" stroke="#1D5BFF" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M32 58V22" stroke="#1D5BFF" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M32 6L43 26L32 21.5L21 26Z" fill="#FF6B00"/>
+      </svg>
+      <span>Perfect Resume</span>
+    </a>
+    <button class="lk-btn" type="button" data-lk-mob-btn aria-expanded="false">Menu</button>
+  </div>
+
+  <!-- 2-COLUMN DASHBOARD LAYOUT -->
+  <div class="lk-shell">
+
+    <!-- LEFT COLUMN: Flat Navigation Sidebar -->
+    <aside class="lk-side" data-lk-sidebar>
+      <a class="lk-brand" href="index.html">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M9 32h11M44 32h11" stroke="#1D5BFF" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M21.5 13.8A21 21 0 1 0 42.5 13.8" fill="none" stroke="#1D5BFF" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M32 58V22" stroke="#1D5BFF" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M32 6L43 26L32 21.5L21 26Z" fill="#FF6B00"/>
+        </svg>
+        <span>Perfect Resume</span>
+      </a>
+
+      <div>
+        <div class="lk-nav-label">Workspace</div>
+        <nav class="lk-nav" aria-label="Account sections">
+          <button type="button" class="lk-nav-btn is-active" data-nav-view="jobs">
+            <span class="lk-nav-btn__l">
+              <span class="lk-ic lk-ic--blue"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+              Applications
+            </span>
+            <span class="lk-count">3</span>
+          </button>
+
+          <button type="button" class="lk-nav-btn" data-nav-view="profile">
+            <span class="lk-nav-btn__l">
+              <span class="lk-ic lk-ic--purple"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>
+              Master Profile
+            </span>
+            <span class="lk-count">19</span>
+          </button>
+
+          <button type="button" class="lk-nav-btn" data-nav-view="mcp">
+            <span class="lk-nav-btn__l">
+              <span class="lk-ic lk-ic--mint"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg></span>
+              MCP Connector
+            </span>
+            <span class="lk-count lk-count--ok">Live</span>
+          </button>
+
+          <button type="button" class="lk-nav-btn" data-nav-view="billing">
+            <span class="lk-nav-btn__l">
+              <span class="lk-ic lk-ic--orange"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg></span>
+              Plan &amp; Usage
+            </span>
+            <span class="lk-count">3/5</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="lk-side-foot">
+        <div class="lk-quota">
+          <div class="lk-quota__top">
+            <strong>Starter plan</strong>
+            <span style="font-family:var(--font-mono);font-size:11px;">3 / 5 jobs</span>
+          </div>
+          <div class="lk-bar"><i></i></div>
+          <div>19 / 25 bullets &middot; 24 / 50 skills</div>
+        </div>
+
+        <div class="lk-back-links">
+          <a href="index.html">&larr; Homepage</a>
+          <a href="how-it-works.html">&larr; How it works</a>
+        </div>
+
+        <div class="lk-user">
+          <div class="lk-avatar">AM</div>
+          <div>
+            <strong>Alex Moreno</strong>
+            <span>alex.moreno@mail.com</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- RIGHT COLUMN: Single Spacious Workspace -->
+    <main class="lk-main">
+      <div class="lk-container">
+
+        <!-- VIEW 1: APPLICATIONS (Default) -->
+        <section class="lk-view is-active" data-view="jobs">
+          <div class="lk-head">
+            <div>
+              <h1 data-j-title>Operations Lead - Northwind</h1>
+              <p data-j-file>Alex Moreno CV - Operations Lead at Northwind.pdf</p>
+            </div>
+            <div class="lk-actions">
+              <button type="button" class="lk-btn">+ New job</button>
+              <button type="button" class="lk-btn">Export DOCX</button>
+              <button type="button" class="lk-btn lk-btn--pri">Download PDF</button>
+            </div>
+          </div>
+
+          <!-- Switch between saved jobs -->
+          <div class="lk-job-strip" role="tablist" aria-label="Saved target jobs">
+            <button type="button" class="lk-job-pill is-active" data-job-id="northwind">
+              <span>Northwind &middot; Ops Lead</span>
+              <span class="lk-badge lk-badge--ok">Good</span>
+            </button>
+            <button type="button" class="lk-job-pill" data-job-id="kestrel">
+              <span>Kestrel &middot; Supply Analyst</span>
+              <span class="lk-badge lk-badge--ok">Good</span>
+            </button>
+            <button type="button" class="lk-job-pill" data-job-id="vektor">
+              <span>Vektor &middot; VP Operations</span>
+              <span class="lk-badge lk-badge--warn">Fair</span>
+            </button>
+          </div>
+
+          <!-- Honest Match Summary Card -->
+          <div class="lk-card">
+            <div class="lk-card__head">
+              <h2>Match breakdown</h2>
+              <span>Honest requirement coverage &middot; no fake percentage</span>
+            </div>
+            <div class="lk-metrics">
+              <div class="lk-metric">
+                <div class="lk-metric__k">Match level</div>
+                <div class="lk-metric__v" data-j-match>Good match</div>
+              </div>
+              <div class="lk-metric">
+                <div class="lk-metric__k">Must-haves</div>
+                <div class="lk-metric__v" data-j-must>5 of 6 covered</div>
+              </div>
+              <div class="lk-metric">
+                <div class="lk-metric__k">Nice-to-haves</div>
+                <div class="lk-metric__v" data-j-nice>2 of 4 covered</div>
+              </div>
+            </div>
+            <div class="lk-gaps-bar">
+              <span>Not in your profile yet (add if true):</span>
+              <span data-j-missing style="display:inline-flex;flex-wrap:wrap;gap:6px;"></span>
+            </div>
+          </div>
+
+          <!-- Package Sub-tabs -->
+          <div class="lk-tabs" role="tablist">
+            <button type="button" class="lk-tab is-active" data-subtab="tailored">Tailored Bullets &amp; Rationale</button>
+            <button type="button" class="lk-tab" data-subtab="pdf">ATS PDF Preview</button>
+            <button type="button" class="lk-tab" data-subtab="letter">Cover Letter</button>
+            <button type="button" class="lk-tab" data-subtab="prep">Interview Prep (8)</button>
+          </div>
+
+          <!-- Subpane 1: Tailored Bullets -->
+          <div class="lk-subpane is-active" data-subpane="tailored">
+            <div class="lk-card">
+              <div class="lk-card__head">
+                <h2>Selected from your Master Profile</h2>
+                <span>Ordered for 6-second recruiter skim</span>
+              </div>
+
+              <div data-j-bullets></div>
+
+              <div class="lk-wording">
+                <div><strong>Posting wording suggestion:</strong> Your profile says <em>Scrum</em>; this job asks for <em>Agile</em>. Line preview: &ldquo;Led two <mark data-lk-word-target>Scrum (Agile)</mark> delivery teams.&rdquo;</div>
+                <div class="lk-w-row">
+                  <button type="button" class="lk-w-btn" data-lk-word="Agile">Use &ldquo;Agile&rdquo;</button>
+                  <button type="button" class="lk-w-btn is-selected" data-lk-word="Scrum (Agile)">Use &ldquo;Scrum (Agile)&rdquo;</button>
+                  <button type="button" class="lk-w-btn" data-lk-word="Scrum">Keep &ldquo;Scrum&rdquo;</button>
+                </div>
+              </div>
+
+              <div class="lk-omitted">
+                <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-3);margin-bottom:8px;">LEFT OUT FOR THIS ROLE (VISIBLE &amp; REVERSIBLE)</div>
+                <div class="lk-omitted__row">
+                  <span>Coordinated the quarterly all-hands logistics for 80 employees.</span>
+                  <button type="button" class="lk-miss-btn" data-include-bullet>+ Include</button>
+                </div>
+                <div class="lk-omitted__row">
+                  <span>Answered internal IT helpdesk tickets during peak onboarding.</span>
+                  <button type="button" class="lk-miss-btn" data-include-bullet>+ Include</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Subpane 2: ATS PDF Preview -->
+          <div class="lk-subpane" data-subpane="pdf">
+            <div class="lk-card" style="background:var(--subtle);">
+              <div class="lk-pdf-sheet">
+                <h3>Alex Moreno</h3>
+                <div class="lk-pdf-sheet__meta">alex.moreno@mail.com &middot; Madrid / Remote EU &middot; linkedin.com/in/alexmoreno</div>
+                <h4>Experience: Harbor Logistics (Operations Manager, 2022&ndash;2026)</h4>
+                <ul data-pdf-bullets></ul>
+                <h4>Core Skills</h4>
+                <div style="font-size:13.5px;color:#2D3748;" data-j-skills>Supplier management, Forecasting, Monthly reporting, Excel, SQL</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Subpane 3: Cover Letter -->
+          <div class="lk-subpane" data-subpane="letter">
+            <div class="lk-card">
+              <div class="lk-card__head">
+                <h2>Tailored Cover Letter</h2>
+                <button type="button" class="lk-btn" data-copy-letter>Copy text</button>
+              </div>
+              <p style="margin:0 0 12px;color:var(--ink-2);">Dear Hiring Team,</p>
+              <p style="margin:0 0 12px;color:var(--ink);line-height:1.68;" data-j-letter></p>
+              <p style="margin:0;color:var(--ink-2);">Best regards,<br>Alex Moreno</p>
+            </div>
+          </div>
+
+          <!-- Subpane 4: Interview Prep -->
+          <div class="lk-subpane" data-subpane="prep">
+            <div class="lk-card">
+              <div class="lk-card__head">
+                <h2>Role-specific Interview Prep</h2>
+                <span>Talking points pulled strictly from your career profile</span>
+              </div>
+              <div class="lk-bullet">
+                <div class="lk-bullet__main">
+                  <span class="lk-ln">Q1</span>
+                  <div>
+                    <div class="lk-bullet__txt">How did you get 40 suppliers to adopt one ordering system without disrupting shipments?</div>
+                    <div class="lk-bullet__why">Anchor: Harbor Logistics migration (35% drop in order errors)</div>
+                  </div>
+                </div>
+              </div>
+              <div class="lk-bullet">
+                <div class="lk-bullet__main">
+                  <span class="lk-ln">Q2</span>
+                  <div>
+                    <div class="lk-bullet__txt">Walk through how your demand forecast changed purchasing decisions.</div>
+                    <div class="lk-bullet__why">Anchor: Regional hub forecast adopted by purchasing</div>
+                  </div>
+                </div>
+              </div>
+              <div class="lk-bullet">
+                <div class="lk-bullet__main">
+                  <span class="lk-ln">Q3</span>
+                  <div>
+                    <div class="lk-bullet__txt">The posting mentions Pricing &amp; Budget ownership. How does your experience bridge that gap?</div>
+                    <div class="lk-bullet__why">Honest gap flag: connect monthly Finance close improvements</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom MCP Sync Strip (inside single right column, NOT a 3rd column) -->
+          <div class="lk-mcp-strip">
+            <div>
+              <strong>Synced via native MCP</strong> &middot; Claude Desktop connected (last call 4&nbsp;min ago: <code>tailor_resume</code>)
+            </div>
+            <button type="button" class="lk-btn" data-jump-view="mcp">Manage MCP &rarr;</button>
+          </div>
+        </section>
+
+        <!-- VIEW 2: MASTER PROFILE -->
+        <section class="lk-view" data-view="profile">
+          <div class="lk-head">
+            <div>
+              <h1>Master Career Profile</h1>
+              <p>4 positions &middot; 19 bullets &middot; 24 skills &middot; reused across every tailored resume</p>
+            </div>
+            <div class="lk-actions">
+              <button type="button" class="lk-btn">Import PDF / DOCX</button>
+              <button type="button" class="lk-btn lk-btn--pri">+ Add achievement</button>
+            </div>
+          </div>
+
+          <div class="lk-card">
+            <div class="lk-card__head">
+              <h2>Operations Manager &middot; Harbor Logistics</h2>
+              <span>2022 &ndash; 2026 &middot; 6 bullets</span>
+            </div>
+
+            <div class="lk-bullet">
+              <div class="lk-bullet__main">
+                <span class="lk-ln">01</span>
+                <div>
+                  <div class="lk-bullet__txt">Led the move of 40 suppliers to one ordering system, cutting order errors by 35%.</div>
+                  <div class="lk-bullet__why">Action + measurable result &middot; used in 2 resumes</div>
+                </div>
+              </div>
+              <span class="lk-badge lk-badge--ok">Ready</span>
+            </div>
+
+            <div class="lk-bullet">
+              <div class="lk-bullet__main">
+                <span class="lk-ln">02</span>
+                <div>
+                  <div class="lk-bullet__txt">Managed monthly finance reporting for regional warehouses.</div>
+                  <div class="lk-bullet__why">Missing outcome: answer what changed below</div>
+                </div>
+              </div>
+              <span class="lk-badge lk-badge--warn" data-coach-badge>Add a result</span>
+            </div>
+
+            <div class="lk-wording">
+              <div style="margin-bottom:6px;"><strong>AI Bullet Coach (from your answers only):</strong></div>
+              <div style="color:var(--ink-2);margin-bottom:8px;">Draft: &ldquo;Rebuilt monthly regional reporting templates, enabling Finance to close two&nbsp;days earlier each month.&rdquo;</div>
+              <button type="button" class="lk-btn lk-btn--pri" data-apply-coach>Save improved bullet</button>
+            </div>
+          </div>
+
+          <div class="lk-card">
+            <div class="lk-card__head">
+              <h2>Career Vault: Skills &amp; older projects that didn&rsquo;t fit one page</h2>
+              <span>Auto-selected when a job asks for them</span>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:7px;">
+              <span class="lk-badge">Supplier audits</span>
+              <span class="lk-badge">Power BI</span>
+              <span class="lk-badge">SQL</span>
+              <span class="lk-badge">2019 warehouse relocation</span>
+              <span class="lk-badge">Demand forecasting</span>
+              <span class="lk-badge">Scrum / Agile delivery</span>
+              <span class="lk-badge">ERP rollout</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 3: MCP CONNECTOR -->
+        <section class="lk-view" data-view="mcp">
+          <div class="lk-head">
+            <div>
+              <h1>MCP Connector</h1>
+              <p>Connect your Master Profile directly to Claude, ChatGPT, or Cursor: profile-first, glass-box rationale &amp; native MCP</p>
+            </div>
+            <div class="lk-actions">
+              <span class="lk-badge lk-badge--ok">Connected &middot; Active</span>
+            </div>
+          </div>
+
+          <div class="lk-card">
+            <div class="lk-card__head">
+              <h2>Your private MCP endpoint</h2>
+              <span>Authenticated via OAuth &middot; read/write to your profile only</span>
+            </div>
+            <div class="lk-code-row">
+              <span>https://mcp.perfect-resume.ai/v1/profile/alex-moreno</span>
+              <button type="button" class="lk-btn" data-copy-mcp>Copy endpoint</button>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;">
+              <span class="lk-badge lk-badge--accent">Claude Desktop &middot; Connected</span>
+              <span class="lk-badge">ChatGPT Apps</span>
+              <span class="lk-badge">Cursor / Windsurf</span>
+            </div>
+          </div>
+
+          <div class="lk-card">
+            <div class="lk-card__head">
+              <h2>Available MCP tools</h2>
+              <span>What your AI agent can do for you</span>
+            </div>
+            <div class="lk-tool-row">
+              <code>add_achievement(role, action, result)</code>
+              <span>Logs a new project win into your Master Profile as soon as you ship it</span>
+            </div>
+            <div class="lk-tool-row">
+              <code>analyze_job(url_or_text)</code>
+              <span>Returns honest match level, must-have coverage, and missing terms</span>
+            </div>
+            <div class="lk-tool-row">
+              <code>tailor_resume(job_id, language)</code>
+              <span>Assembles single-column ATS PDF + cover letter + interview prep</span>
+            </div>
+            <div class="lk-tool-row">
+              <code>list_profile_gaps()</code>
+              <span>Finds bullets missing measurable outcomes so you strengthen them once</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- VIEW 4: PLAN & USAGE -->
+        <section class="lk-view" data-view="billing">
+          <div class="lk-head">
+            <div>
+              <h1>Plan &amp; Usage</h1>
+              <p>Upgrade when your job search picks up intensity. Cancel or downgrade anytime.</p>
+            </div>
+          </div>
+
+          <div class="lk-card">
+            <div class="lk-plans">
+              <div class="lk-plan lk-plan--cur">
+                <span class="lk-badge lk-badge--ok" style="margin-bottom:8px;">Current plan</span>
+                <h3>Starter</h3>
+                <div class="lk-plan__price">$0 <span>/ forever</span></div>
+                <ul>
+                  <li>5 job analyses / 30&nbsp;days</li>
+                  <li>Up to 25 bullets &amp; 50 skills</li>
+                  <li>Native MCP + Extension + PDF</li>
+                </ul>
+              </div>
+
+              <div class="lk-plan">
+                <span class="lk-badge lk-badge--accent" style="margin-bottom:8px;">Most popular</span>
+                <h3>Silver</h3>
+                <div class="lk-plan__price">$29 <span>/ month</span></div>
+                <ul>
+                  <li>50 job analyses / 30&nbsp;days</li>
+                  <li>Up to 50 bullets &amp; 100 skills</li>
+                  <li>DOCX + resumes in job&rsquo;s language</li>
+                </ul>
+              </div>
+
+              <div class="lk-plan">
+                <span class="lk-badge" style="margin-bottom:8px;">High volume</span>
+                <h3>Gold</h3>
+                <div class="lk-plan__price">$99 <span>/ month</span></div>
+                <ul>
+                  <li>1,000 job analyses / 30&nbsp;days</li>
+                  <li>Unlimited bullets &amp; skills</li>
+                  <li>All export formats &amp; MCP</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="lk.js"></script>
+</body>
+</html>
