@@ -311,6 +311,10 @@ img { display: block; max-width: 100%; }
   object-fit: cover;
   object-position: top center;
 }
+.shot-frame--contain img {
+  object-fit: contain;
+  object-position: top center;
+}
 
 .shot-foot {
   padding: 13px 16px;
