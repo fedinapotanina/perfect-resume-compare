@@ -1,4 +1,4 @@
-/* Perfect Resume — Hero Comparison with Carousel (Light-only, No Sticky) */
+/* Perfect Resume - Hero Comparison with Carousel (Light-only, No Sticky) */
 
 :root {
   --bg: #F7F6F3;
@@ -92,7 +92,7 @@ img { display: block; max-width: 100%; }
 .sec-head span { font-size: 13.5px; color: var(--ink-3); }
 
 /* --------------------------------------------------------------------------
-   CAROUSEL (Как есть -> Вариант 1 -> Вариант 2 -> Вариант 3)
+   CAROUSEL (Current -> Concept 1 -> Concept 2 -> Concept 3)
    -------------------------------------------------------------------------- */
 .car-controls {
   display: flex;
